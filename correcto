@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Optimizada - Alta Velocidad y Accesibilidad</title>
+    <meta name="description" content="Descubre nuestra plataforma de alta velocidad optimizada para captar clientes en tiempo récord. Soporte 24/7 y arquitectura semántica profesional.">
+    <style>
+        /* CSS Moderno, Limpio y Semántico */
+        :root {
+            --primary: #4f46e5;
+            --primary-hover: #4338ca;
+            --text-main: #1f2937;
+            --text-muted: #4b5563;
+            --bg-body: #f9fafb;
+            --bg-card: #ffffff;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.5;
+        }
+
+        header {
+            background-color: white;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1.5rem;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        nav a:hover, nav a:focus {
+            color: var(--primary);
+            outline: 2px solid var(--primary);
+            outline-offset: 4px;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            text-align: center;
+            color: #111827;
+            margin-bottom: 2.5rem;
+        }
+
+        /* Grid moderno responsivo sin necesidad de Media Queries pesadas */
+        .grid-beneficios {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .tarjeta-beneficio {
+            background: var(--bg-card);
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+            padding: 1.5rem;
+            border: 1px solid #e5e7eb;
+        }
+
+        .tarjeta-beneficio img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+        .tarjeta-beneficio h3 {
+            font-size: 1.25rem;
+            color: #111827;
+            margin: 1rem 0 0.5rem 0;
+        }
+
+        .tarjeta-beneficio p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin: 0;
+        }
+
+        .cta-container {
+            text-align: center;
+            margin: 3rem 0;
+        }
+
+        /* Botón nativo perfectamente accesible y con alto contraste */
+        .btn-cta {
+            background-color: var(--primary);
+            color: white;
+            padding: 0.85rem 2rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .btn-cta:hover {
+            background-color: var(--primary-hover);
+        }
+
+        .btn-cta:focus {
+            outline: 3px solid #c7d2fe;
+            outline-offset: 2px;
+        }
+
+        footer {
+            background-color: #111827;
+            color: #9ca3af;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 5rem;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Mi Landing</div>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="#features">Beneficios</a></li>
+                <li><a href="#precios">Precios</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <h1>¡Consigue más clientes hoy mismo!</h1>
+        
+        <section id="features" aria-label="Características del servicio">
+            <div class="grid-beneficios">
+                
+                <article class="tarjeta-beneficio">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80" 
+                         alt="Gráficos estadísticos de crecimiento financiero en una pantalla de computadora"
+                         loading="lazy">
+                    <h3>Súper Rápido</h3>
+                    <p>Nuestra plataforma carga en menos de un segundo garantizado gracias al código optimizado.</p>
+                </article>
+
+                <article class="tarjeta-beneficio">
+                    <img src="https://images.unsplash.com/photo-1521791136368-1a46827d0a16?w=600&q=80" 
+                         alt="Dos personas profesionales del equipo de atención al cliente sonriendo en su espacio de trabajo"
+                         loading="lazy">
+                    <h3>Soporte 24/7</h3>
+                    <p>Estamos listos para ayudarte en cualquier momento del día a través de chat, correo o llamada.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <div class="cta-container">
+            <button type="button" class="btn-cta" onclick="alert('¡Formulario abierto con éxito de forma accesible!')">
+                Registrarme Gratis
+            </button>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Mi Empresa Accesible. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
